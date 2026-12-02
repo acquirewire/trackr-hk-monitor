@@ -6,6 +6,12 @@
     "name": "Summer Associate Consultant – 2029 Internship Program"
   },
   {
+    "id": "08bgg66ol7",
+    "status": "open",
+    "company": "JLL",
+    "name": "Asset Management Intern (July 2027 Start)"
+  },
+  {
     "id": "0ji574xrj5",
     "status": "closed",
     "company": "Man Group",
@@ -142,6 +148,18 @@
     "status": "open",
     "company": "Graham Capital Management",
     "name": "2027 Summer Internship"
+  },
+  {
+    "id": "3qmn725nd4",
+    "status": "open",
+    "company": "Standard Chartered",
+    "name": "Audit Internship Programme 2027"
+  },
+  {
+    "id": "3r9lyyu4n7",
+    "status": "not-open",
+    "company": "JLL",
+    "name": "Building Surveying Intern (July 2027 Start)"
   },
   {
     "id": "3u0g1uef0a",
@@ -546,6 +564,12 @@
     "name": "Equities Sales and Trading Summer Internship 2027"
   },
   {
+    "id": "b155i8we5e",
+    "status": "open",
+    "company": "JLL",
+    "name": "Commercial Surveying Intern (July 2027 Start)"
+  },
+  {
     "id": "b5h2vlmj7b",
     "status": "closed",
     "company": "Optiver",
@@ -616,6 +640,12 @@
     "status": "open",
     "company": "Brevan Howard",
     "name": "2027 Summer Internship Program - Systematic Trading"
+  },
+  {
+    "id": "br88k83y8c",
+    "status": "open",
+    "company": "JLL",
+    "name": "Residential Surveying Intern (July 2027 Start)"
   },
   {
     "id": "bs8nsgxgt2",
@@ -1158,6 +1188,12 @@
     "name": "Corporate Banking & Markets Internship"
   },
   {
+    "id": "fts0nn1xtu",
+    "status": "open",
+    "company": "JLL",
+    "name": "Quantity Surveying Intern (July 2027 Start)"
+  },
+  {
     "id": "fv4i0rsutg",
     "status": "not-open",
     "company": "Dimensional Fund Advisors",
@@ -1270,6 +1306,12 @@
     "status": "not-open",
     "company": "Colliers",
     "name": "Summer Internship 2027"
+  },
+  {
+    "id": "h50v5gyhho",
+    "status": "open",
+    "company": "OMERS",
+    "name": "Intern, Infrastructure Investments Summer 2027"
   },
   {
     "id": "h6hoo3cydb",
@@ -1675,7 +1717,7 @@
   },
   {
     "id": "kbrgyn6z80",
-    "status": "open",
+    "status": "closed",
     "company": "GIC",
     "name": "GIC Internship Programme 2027"
   },
@@ -2083,9 +2125,9 @@
   },
   {
     "id": "njh66pwkvk",
-    "status": "not-open",
+    "status": "open",
     "company": "JLL",
-    "name": "Capital Markets Intern - London"
+    "name": "Capital Markets Intern (July 2027 Start)"
   },
   {
     "id": "nk94lqpsx4",
@@ -2239,7 +2281,7 @@
   },
   {
     "id": "ogo979opdr",
-    "status": "open",
+    "status": "closed",
     "company": "Castleton Commodities International",
     "name": "Principal Investments Intern (Summer 2027)"
   },
@@ -2449,7 +2491,7 @@
   },
   {
     "id": "qf1fmy9uio",
-    "status": "closed",
+    "status": "open",
     "company": "Capital One",
     "name": "Strategy Analyst Summer Internship"
   },
@@ -2887,7 +2929,7 @@
   },
   {
     "id": "tjm45wt1ka",
-    "status": "open",
+    "status": "closed",
     "company": "Arch Insurance International",
     "name": "Actuarial Summer Internship - 2027"
   },
@@ -3103,7 +3145,7 @@
   },
   {
     "id": "vf402mk2y5",
-    "status": "open",
+    "status": "closed",
     "company": "DC Advisory",
     "name": "Summer Intern 2027 Programme"
   },
