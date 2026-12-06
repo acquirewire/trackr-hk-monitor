@@ -139,7 +139,7 @@
   },
   {
     "id": "3dspc3tigg",
-    "status": "open",
+    "status": "closed",
     "company": "Nomura",
     "name": "2027 - Summer Internship (Securitised Products and Private Credit Trading / Structuring)"
   },
@@ -325,7 +325,7 @@
   },
   {
     "id": "7hcdw0f751",
-    "status": "open",
+    "status": "closed",
     "company": "Nomura",
     "name": "2027 - Global Markets (Sales, Trading, Structuring & Research) - Summer Internship"
   },
@@ -721,7 +721,7 @@
   },
   {
     "id": "c6b4ad5916",
-    "status": "open",
+    "status": "closed",
     "company": "Nomura",
     "name": "2027 - Global Markets Digital Office - Summer Internship (Quants & Strats)"
   },
@@ -799,7 +799,7 @@
   },
   {
     "id": "cvvyadayzh",
-    "status": "open",
+    "status": "closed",
     "company": "Nomura",
     "name": "2027 - Investment Banking - Coverage & Advisory - Summer Internship"
   },
@@ -823,7 +823,7 @@
   },
   {
     "id": "d52bzj049j",
-    "status": "open",
+    "status": "closed",
     "company": "NatWest Markets",
     "name": "NatWest Markets - Quantitative Analytics - Internship"
   },
@@ -1213,7 +1213,7 @@
   },
   {
     "id": "gbignl0m21",
-    "status": "closed",
+    "status": "open",
     "company": "IMC Trading",
     "name": "Trader Intern (2027)"
   },
@@ -1306,12 +1306,6 @@
     "status": "not-open",
     "company": "Colliers",
     "name": "Summer Internship 2027"
-  },
-  {
-    "id": "h50v5gyhho",
-    "status": "open",
-    "company": "OMERS",
-    "name": "Intern, Infrastructure Investments Summer 2027"
   },
   {
     "id": "h6hoo3cydb",
@@ -1741,7 +1735,7 @@
   },
   {
     "id": "kk8tgbn1mu",
-    "status": "not-open",
+    "status": "open",
     "company": "Teza Technologies",
     "name": "2027 Quantitative Research Internship"
   },
@@ -2521,7 +2515,7 @@
   },
   {
     "id": "qlvk04173j",
-    "status": "open",
+    "status": "closed",
     "company": "Nomura",
     "name": "2027 - Investment Banking - Client Financing Solutions - Summer Internship"
   },
