@@ -1753,7 +1753,7 @@
   },
   {
     "id": "kmpvb19l8n",
-    "status": "open",
+    "status": "closed",
     "company": "First Wealth",
     "name": "Summer Internship 2027"
   },
@@ -1969,7 +1969,7 @@
   },
   {
     "id": "mg2wuyo7pv",
-    "status": "closed",
+    "status": "open",
     "company": "Blackstone",
     "name": "2027 Summer Analyst"
   },
@@ -3037,9 +3037,9 @@
   },
   {
     "id": "uhco25svzv",
-    "status": "not-open",
+    "status": "open",
     "company": "Welltower",
-    "name": "2027 Summer Analyst - Real Estate Investments"
+    "name": "'27 Summer Analyst – Real Estate Investments"
   },
   {
     "id": "ukoiuzk1z2",
@@ -3433,9 +3433,9 @@
   },
   {
     "id": "xetcazb7wg",
-    "status": "not-open",
+    "status": "open",
     "company": "Compass Lexecon",
-    "name": "Intern (Summer 2027)"
+    "name": "Summer Intern | Competition Practice"
   },
   {
     "id": "xfyqgkgvqu",

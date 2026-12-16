@@ -289,7 +289,7 @@
   },
   {
     "id": "jknmr6c9l3",
-    "status": "open",
+    "status": "closed",
     "company": "IMC Trading",
     "name": "2027 - Trader Intern"
   },
@@ -307,7 +307,7 @@
   },
   {
     "id": "jpetms81sw",
-    "status": "closed",
+    "status": "open",
     "company": "AlphaSights",
     "name": "Summer Internship Program, Client Service (2027 Start)"
   },
@@ -328,6 +328,12 @@
     "status": "closed",
     "company": "Caldwell Bray Securities",
     "name": "Quantitative Researcher Internship - 2027"
+  },
+  {
+    "id": "k79n7fsusy",
+    "status": "open",
+    "company": "TEKsystems",
+    "name": "Business Development Intern"
   },
   {
     "id": "k9kzhtt3xb",
@@ -391,7 +397,7 @@
   },
   {
     "id": "na1bi4msts",
-    "status": "open",
+    "status": "closed",
     "company": "Jump Trading",
     "name": "Campus Quantitative Trader (Intern)"
   },
@@ -427,7 +433,7 @@
   },
   {
     "id": "omky7f3m96",
-    "status": "open",
+    "status": "closed",
     "company": "Susquehanna International Group",
     "name": "Quantitative Trading/Research Internship: Summer 2027"
   },
