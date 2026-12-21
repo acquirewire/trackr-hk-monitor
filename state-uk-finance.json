@@ -30,6 +30,12 @@
     "name": "2027 Commercial & Investment Banking - Sales - Summer Internship"
   },
   {
+    "id": "0u604uq5gw",
+    "status": "open",
+    "company": "William Blair",
+    "name": "Investment Banking Summer Analyst, Secondary Advisory"
+  },
+  {
     "id": "0y83pljr03",
     "status": "open",
     "company": "J.P. Morgan",
@@ -1116,6 +1122,12 @@
     "name": "Underwriting Assistant Intern"
   },
   {
+    "id": "ffnuc2ppup",
+    "status": "open",
+    "company": "William Blair",
+    "name": "Investment Banking Summer Analyst, Fund Placement"
+  },
+  {
     "id": "fgvptgvhtm",
     "status": "closed",
     "company": "Deloitte",
@@ -1429,9 +1441,9 @@
   },
   {
     "id": "ifa4g777x0",
-    "status": "not-open",
+    "status": "open",
     "company": "Burford Capital",
-    "name": "Summer Analyst Internship"
+    "name": "2027 Summer Analyst"
   },
   {
     "id": "igzfyg43go",
@@ -2136,6 +2148,12 @@
     "name": "Summer Internship 2027"
   },
   {
+    "id": "nmqqhm25ff",
+    "status": "open",
+    "company": "TD Securities",
+    "name": "2027 Summer Internship - Investment Banking (Energy, Power and Utilities)"
+  },
+  {
     "id": "nqf2tv2w12",
     "status": "not-open",
     "company": "Leo-Crown Estates",
@@ -2400,6 +2418,12 @@
     "name": "Assessed Internship Programme 2027"
   },
   {
+    "id": "prd4ctad6q",
+    "status": "open",
+    "company": "William Blair",
+    "name": "Investment Banking Summer Analyst, Debt Advisory"
+  },
+  {
     "id": "ptdp3w0lho",
     "status": "closed",
     "company": "FTI Consulting",
@@ -2557,7 +2581,7 @@
   },
   {
     "id": "quig4d87tl",
-    "status": "not-open",
+    "status": "open",
     "company": "Teneo",
     "name": "Financial Advisory Internship 2027"
   },
@@ -2749,9 +2773,9 @@
   },
   {
     "id": "seznp26awp",
-    "status": "not-open",
+    "status": "open",
     "company": "CITIC CLSA",
-    "name": "Internship Programme 2027"
+    "name": "International Internship Programme 2027"
   },
   {
     "id": "si17jqldqr",

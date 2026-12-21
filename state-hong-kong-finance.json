@@ -1,5 +1,11 @@
 [
   {
+    "id": "0qiroz69rp",
+    "status": "open",
+    "company": "Invesco",
+    "name": "2027 Summer Internship Program"
+  },
+  {
     "id": "0z8hmkenwi",
     "status": "closed",
     "company": "Millennium Management",
@@ -556,6 +562,12 @@
     "status": "not-open",
     "company": "CICC",
     "name": "2027 Summer Intern"
+  },
+  {
+    "id": "u62t0uf1w6",
+    "status": "open",
+    "company": "Balyasny Asset Management",
+    "name": "Fundamental L/S Analyst - Equities Investment Teams (Summer Internship)"
   },
   {
     "id": "uayvhzgxgy",
