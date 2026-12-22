@@ -1033,7 +1033,7 @@
   },
   {
     "id": "etpr8cn8rs",
-    "status": "open",
+    "status": "closed",
     "company": "RSM",
     "name": "Internship 2027"
   },
@@ -2137,9 +2137,9 @@
   },
   {
     "id": "nk94lqpsx4",
-    "status": "not-open",
+    "status": "open",
     "company": "Oracle",
-    "name": "Financial Analyst Intern"
+    "name": "Intern"
   },
   {
     "id": "nm6hs23cj2",
@@ -2350,12 +2350,6 @@
     "status": "closed",
     "company": "TP ICAP",
     "name": "Risk Summer Internship 2027"
-  },
-  {
-    "id": "p2g3e1z311",
-    "status": "closed",
-    "company": "Halvorsen Capital Partners",
-    "name": "Summer Intern Programme 2027"
   },
   {
     "id": "p5ry62gg69",
@@ -2718,12 +2712,6 @@
     "name": "Internship Programme - Summer 2027"
   },
   {
-    "id": "rxe3gtzu80",
-    "status": "closed",
-    "company": "Caldwell Bray Securities",
-    "name": "2027 Academy Investment Summer Internship"
-  },
-  {
     "id": "s07a4s0rpi",
     "status": "not-open",
     "company": "Quadrature",
@@ -2734,12 +2722,6 @@
     "status": "open",
     "company": "GP Bullhound",
     "name": "Future Stars Spring Week 2027 - London"
-  },
-  {
-    "id": "s0cxzr84uo",
-    "status": "closed",
-    "company": "Northgate Advisory Group",
-    "name": "Summer Internship"
   },
   {
     "id": "s0uo2eieep",
@@ -3013,7 +2995,7 @@
   },
   {
     "id": "twiav5mr2j",
-    "status": "open",
+    "status": "closed",
     "company": "Zeus Capital",
     "name": "Zeus 2027 Internship"
   },
