@@ -1147,7 +1147,7 @@
   },
   {
     "id": "fhy62vq6u6",
-    "status": "not-open",
+    "status": "open",
     "company": "LMR Partners",
     "name": "Investments Summer Internship 2027"
   },
@@ -1912,6 +1912,12 @@
     "status": "not-open",
     "company": "Network Rail",
     "name": "Finance Summer Placement"
+  },
+  {
+    "id": "lqyqifpj5d",
+    "status": "open",
+    "company": "Centrica",
+    "name": "Commercial Analyst Summer Intern"
   },
   {
     "id": "ls80h3yvi5",
@@ -2886,6 +2892,12 @@
     "name": "Summer Internship"
   },
   {
+    "id": "t5sx6ty35f",
+    "status": "open",
+    "company": "Sculptor Capital Management",
+    "name": "Real Estate Intern, Acquisitions (NY-based, London Track) – Summer 2028"
+  },
+  {
     "id": "t6kidzr69g",
     "status": "closed",
     "company": "Barings",
@@ -3025,7 +3037,7 @@
   },
   {
     "id": "u90ffc8sht",
-    "status": "not-open",
+    "status": "open",
     "company": "Centrica",
     "name": "Finance Summer Internship"
   },
@@ -3448,6 +3460,12 @@
     "status": "closed",
     "company": "Scotiabank",
     "name": "2027 Summer Internship"
+  },
+  {
+    "id": "xihfsjlhmx",
+    "status": "open",
+    "company": "Centrica",
+    "name": "Business Management Summer Intern"
   },
   {
     "id": "xiil4fa6jd",
